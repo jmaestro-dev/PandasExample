@@ -1,0 +1,4 @@
+/__pycache__
+/sqs_high_delay_eu_purchases.csv
+/sqs_logs_processed.csv
+/sqs_summary.csv
